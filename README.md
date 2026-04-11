@@ -67,13 +67,11 @@
 
 ---
 
-# 🚀 Featured Projects (Coming Soon)
+# 🚀 Featured Projects
 
 <div align="center">
 
-🔐 Building real-world cybersecurity projects  
-🧠 Writing CTF writeups & walkthroughs  
-⚡ Sharing practical labs & scripts  
+🔗 <a href="https://github.com/0xghanim/ctf-writeup-brkcys">My First CTF Write-up</a>
 
 </div>
 
