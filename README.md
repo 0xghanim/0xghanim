@@ -93,6 +93,10 @@
 <img src="https://img.shields.io/badge/Gmail-green?style=for-the-badge&logo=gmail">
 </a>
 
+<a href="https://0xghanim.github.io/portfolio/">
+  <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=firefoxbrowser&logoColor=white">
+</a>
+
 </div>
 
 ---
