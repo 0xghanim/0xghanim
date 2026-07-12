@@ -71,9 +71,9 @@
 
 <div align="center">
 
-🔗 <a href="https://github.com/0xghanim/ctf-writeup-brkcys">My First CTF Write-up</a>
-</br>
 🔗 <a href="https://github.com/0xghanim/CCNA_FinalProject_UniversityPrivateNetwork">CCNA Final Project University Private Network</a>
+</br>
+🔗 <a href="https://github.com/0xghanim/ctf-writeup-brkcys">My First CTF Write-up</a>
 </div>
 
 ---
